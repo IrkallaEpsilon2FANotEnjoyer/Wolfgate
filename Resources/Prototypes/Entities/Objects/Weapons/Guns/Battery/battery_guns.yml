@@ -416,13 +416,13 @@
     startingCharge: 2000
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Wolfgate Tweak 3 second delay before regaining 1.5 shot every 2 seconds as opposed to 30 second delay to regain 2 shots a second 
+  # WOLFGATE(Weapons) START Tweak 3 second delay before regaining 1.5 shot every 2 seconds as opposed to 30 second delay to regain 2 shots a second 
   - type: BatterySelfRecharger
     autoRecharge: true
     autoRechargeRate: 75
     autoRechargePause: true
     autoRechargePauseTime: 3
-  # End Wolfgate
+  # WOLFGATE END
 
 - type: entity
   name: VCD QBH-12 Pulse Carbine
@@ -465,13 +465,13 @@
     startingCharge: 3000
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Wolfgate Tweak 2 second delay before regaining 1 shot every seconds as opposed to 30 second delay to regain 2 shots a second.
+  # WOLFGATE(Weapons) START 2 second delay before regaining 1 shot every seconds as opposed to 30 second delay to regain 2 shots a second.
   - type: BatterySelfRecharger
     autoRecharge: true
     autoRechargeRate: 100
     autoRechargePause: true
     autoRechargePauseTime: 2
-  # End Wolfgate
+  # WOLFGATE END
 
 - type: entity
   name: VCD QBH-11 Pulse Rifle
@@ -509,7 +509,7 @@
     startingCharge: 6000 # Mono
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Wolfgate Tweak 2 second delay before regaining 1.5 shot every seconds as opposed to 30 second delay to regain 2 shots a second. 
+  # WOLFGATE(Weapons) START 2 second delay before regaining 1.5 shot every seconds as opposed to 30 second delay to regain 2 shots a second. 
   - type: BatterySelfRecharger
     autoRecharge: true
     autoRechargeRate: 150
@@ -518,7 +518,7 @@
   - type: SpeedModifiedOnWield
     walkModifier: 0.90
     sprintModifier: 0.85
-  # End Wolfgate
+  # WOLFGATE END
 
   # Mono Addition
 
@@ -558,7 +558,7 @@
     startingCharge: 6000 # Mono
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Wolfgate Tweak Cyborg variant of the rifle has a higher charge delay but same charge rate to the pulse rifle
+  # WOLFGATE(Weapons) START Cyborg variant of the rifle has a higher charge delay but same charge rate to the pulse rifle
   - type: BatterySelfRecharger
     autoRecharge: true
     autoRechargeRate: 150
@@ -567,7 +567,7 @@
   - type: SpeedModifiedOnWield
     walkModifier: 0.90
     sprintModifier: 0.85
-  # End Wolfgate
+  # WOLFGATE END
 
 - type: entity
   name: laser cannon
