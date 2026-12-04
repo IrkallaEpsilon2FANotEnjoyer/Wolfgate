@@ -416,13 +416,13 @@
     startingCharge: 2000
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Mono Additions
+  # Wolfgate Tweak - 3 second delay before regaining 1.5 shot every 2 seconds as opposed to 30 second delay to regain 2 shots a second - Pistol is rather compact so the self charger is probably not that impressive
   - type: BatterySelfRecharger
     autoRecharge: true
-    autoRechargeRate: 200
+    autoRechargeRate: 75
     autoRechargePause: true
-    autoRechargePauseTime: 30
-  # End Mono
+    autoRechargePauseTime: 3
+  # End Wolfgate
 
 - type: entity
   name: VCD QBH-12 Pulse Carbine
@@ -465,13 +465,13 @@
     startingCharge: 3000
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Mono Additions
+  # Wolfgate Tweak - 2 second delay before regaining 1 shot every seconds as opposed to 30 second delay to regain 2 shots a second. Bigger gun probably means better space for its vanometric powercell or whatever bullshit it runs on
   - type: BatterySelfRecharger
     autoRecharge: true
-    autoRechargeRate: 200
+    autoRechargeRate: 100
     autoRechargePause: true
-    autoRechargePauseTime: 30
-  # End Mono
+    autoRechargePauseTime: 2
+  # End Wolfgate
 
 - type: entity
   name: VCD QBH-11 Pulse Rifle
@@ -509,16 +509,16 @@
     startingCharge: 6000 # Mono
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Mono Additions
+  # Wolfgate Tweak - 2 second delay before regaining 1.5 shot every seconds as opposed to 30 second delay to regain 2 shots a second. These things are full sized weapons with a slowdown. Might aswell make it usable in battle
   - type: BatterySelfRecharger
     autoRecharge: true
-    autoRechargeRate: 200
+    autoRechargeRate: 150
     autoRechargePause: true
-    autoRechargePauseTime: 30
+    autoRechargePauseTime: 2
   - type: SpeedModifiedOnWield
     walkModifier: 0.90
     sprintModifier: 0.85
-  # End Mono
+  # End Wolfgate
 
   # Mono Addition
 
@@ -558,16 +558,16 @@
     startingCharge: 6000 # Mono
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Mono Additions
+  # Wolfgate Tweak - Cyborg variant of the rifle has a higher charge delay but same charge rate to the pulse rifle
   - type: BatterySelfRecharger
     autoRecharge: true
-    autoRechargeRate: 200
+    autoRechargeRate: 150
     autoRechargePause: true
-    autoRechargePauseTime: 30
+    autoRechargePauseTime: 4
   - type: SpeedModifiedOnWield
     walkModifier: 0.90
     sprintModifier: 0.85
-  # End Mono
+  # End Wolfgate
 
 - type: entity
   name: laser cannon
