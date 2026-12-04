@@ -416,7 +416,7 @@
     startingCharge: 2000
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Wolfgate Tweak - 3 second delay before regaining 1.5 shot every 2 seconds as opposed to 30 second delay to regain 2 shots a second - Pistol is rather compact so the self charger is probably not that impressive
+  # Wolfgate Tweak 3 second delay before regaining 1.5 shot every 2 seconds as opposed to 30 second delay to regain 2 shots a second 
   - type: BatterySelfRecharger
     autoRecharge: true
     autoRechargeRate: 75
@@ -465,7 +465,7 @@
     startingCharge: 3000
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Wolfgate Tweak - 2 second delay before regaining 1 shot every seconds as opposed to 30 second delay to regain 2 shots a second. Bigger gun probably means better space for its vanometric powercell or whatever bullshit it runs on
+  # Wolfgate Tweak 2 second delay before regaining 1 shot every seconds as opposed to 30 second delay to regain 2 shots a second.
   - type: BatterySelfRecharger
     autoRecharge: true
     autoRechargeRate: 100
@@ -509,7 +509,7 @@
     startingCharge: 6000 # Mono
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Wolfgate Tweak - 2 second delay before regaining 1.5 shot every seconds as opposed to 30 second delay to regain 2 shots a second. These things are full sized weapons with a slowdown. Might aswell make it usable in battle
+  # Wolfgate Tweak 2 second delay before regaining 1.5 shot every seconds as opposed to 30 second delay to regain 2 shots a second. 
   - type: BatterySelfRecharger
     autoRecharge: true
     autoRechargeRate: 150
@@ -558,7 +558,7 @@
     startingCharge: 6000 # Mono
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # Wolfgate Tweak - Cyborg variant of the rifle has a higher charge delay but same charge rate to the pulse rifle
+  # Wolfgate Tweak Cyborg variant of the rifle has a higher charge delay but same charge rate to the pulse rifle
   - type: BatterySelfRecharger
     autoRecharge: true
     autoRechargeRate: 150
