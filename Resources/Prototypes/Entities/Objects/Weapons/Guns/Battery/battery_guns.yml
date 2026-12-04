@@ -558,7 +558,7 @@
     startingCharge: 6000 # Mono
   - type: PirateBountyItem # Mono
     id: ExperimentalFactionWeapon
-  # WOLFGATE(Weapons) START: Cyorg variant of the rifle has a higher charge delay but same charge rate to the pulse rifle
+  # WOLFGATE(Weapons) START: Cyborg variant of the rifle has a higher charge delay but same charge rate to the pulse rifle
   - type: BatterySelfRecharger
     autoRecharge: true
     autoRechargeRate: 150
